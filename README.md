@@ -1,6 +1,6 @@
 # Hash Map
 
-A [hash map](https://en.wikipedia.org/wiki/Hash_table) implementation in C.
+An implementation of a [Map ADT](https://en.wikipedia.org/wiki/Abstract_data_type) using a [hash map](https://en.wikipedia.org/wiki/Hash_table).
 
 ## Getting Started
 
